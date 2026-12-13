@@ -11,7 +11,8 @@
 - v1.0.0: скил `autodocs`, шаблоны четырёх файлов, `install.sh`, `AGENTS.snippet.md`,
   README на английском и русском, MIT.
 - Проверено: 5/5 GREEN-прогонов, 3/3 continuation, E2E из трёх задач.
-- Опубликовано: https://github.com/Vlad175cm/autodocs (public, тег `v1.0.0`).
+- Опубликовано: https://github.com/Vlad175cm/autodocs (public, тег `v1.0.0`,
+  релиз: https://github.com/Vlad175cm/autodocs/releases/tag/v1.0.0).
 
 ## Архитектура
 - `SKILL.md` — инструкции агенту: гейт, роли файлов, процедура до и после задачи, архив.

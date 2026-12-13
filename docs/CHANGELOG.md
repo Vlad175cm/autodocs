@@ -13,3 +13,4 @@ MIT, проектные доки.
 `README.md`, `README.ru.md`, `LICENSE`, `.gitignore`, `docs/*`.
 Проверка: `bash -n install.sh`; песочница установки, `--force`, `--with-agents`;
 субагент создал четыре файла в чистом проекте; `gh repo view`; `gh release view v1.0.0`.
+Release: https://github.com/Vlad175cm/autodocs/releases/tag/v1.0.0
